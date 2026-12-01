@@ -1,80 +1,37 @@
-
-<html>
-	<head>
-		<meta charset="utf-8">
-		<h2> CASA </h2>
-		<title>CASA</title>
-	</head>
-
-	<body>
-		<a href="https://casaguides.nrao.edu/index.php?title=Main_Page"> CASA  Guides </a>: 
-		This wiki provides tutorials for reducing data in CASA. 
-
-	<br>
-	<br>
-
-		<a href="https://safe.nrao.edu/wiki/bin/view/Main/WebHome"> The NRAO CASA Public Wiki</a>: 
-		you might could find many useful things in there. 
-
-	<br>
-
-
-	<br>
-
-		<a href="https://casaguides.nrao.edu/index.php?title=Image_Continuum"> Create an Averaged Continuum MS</a>: 
-		You can spectrally average the channels together to reduce the size of the continuum ms. 
-		The number of channels that you can average together is limited by what is referred to as 
-		"bandwidth smearing". You can find the maximum bandwidth each averaged channel can be to 
-		avoid bandwidth smearing worse than about 1% in this link. 
-
-	<br>
-
-
-	<br>
-
-		<a href="https://casaguides.nrao.edu/index.php/ALMA_Cycle_7_Imaging_Pipeline_Reprocessing"> Imaging Pipeline Reprocessing</a>: 
-		This guide describes some examples for perfecting the interferometric imaging products from the ALMA Cycle 7 Pipeline.  
-
-	<br>
-
-
-
-	<br>
-
-		<a href="https://casaguides.nrao.edu/index.php/M100_Band3_Combine_6.1"> Combine data</a>: 
-		Here is one example how to combine the differet dataset: M100 Band3 Combine in CASA 6.1. 
-
-	<br>
-
-
-	
-	<br>
-
-		<a href="https://casaguides.nrao.edu/index.php?title=Self-Calibration_Template"> Self-calibration </a>: 
-		Here is a Self-Calibration Template. 
-
-	<br>
-
-
-	<br>
-		<a href="https://github.com/folguinch/GoContinuum"> GoContinuum </a>: 
-		This github provides continuum subtraction program using CASA. 
-		This program uses an asymmetric sigma clip algorithm to find line-free channels in 
-		the spectrum of the maximum of a data cube. It then uses these channels to produce 
-		a continuum subtracted ms and quality assurance continuum images. 
-
-		<br>
-		<br>
-		<h3> Some Note for clean </h3>
-		Some information from CASA guides. 
-		<br>
-		For the most effective cleaning, we recommend using a pixel size such that there are 3 - 5 pixels 
-		across the synthesized beam. Based on the assumed synthesized beam size of 46 arcsec, 
-		we will use a cell (pixel) size of 8 arcsec.
-		<br>
-		As a general guideline, we recommend image sizes 5x2^nx3^m (n=1,2,..., m=1,2,...) pixels, 
-		e.g. 160, 1280 pixels, etc. for improved processing speeds.
-
-	</body>
-
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CASA | Shanghuo Li</title>
+<link rel="stylesheet" href="../css/academic.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="banner" aria-hidden="true"></div>
+<nav aria-label="Main navigation"><ul class="wrap"><li><a href="../index.html">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../research.html">Research</a></li>
+<li><a href="../media.html">Media</a></li>
+<li><a href="../teaching.html">Teaching</a></li>
+<li><a href="../software.html" aria-current="page">Software</a></li></ul></nav>
+</header>
+<main class="wrap" id="main">
+<p><a href="../software.html">← Software and resources</a></p><h1>CASA</h1>
+<p class="lead">Common Astronomy Software Applications for radio-astronomy data reduction.</p>
+<p><a href="https://casa.nrao.edu/">Official CASA documentation and downloads</a></p>
+<h2>Guides and tools</h2><ul class="timeline">
+<li><a href="https://casaguides.nrao.edu/index.php?title=Main_Page">CASA Guides</a> — Tutorials for calibrating and imaging data in CASA.</li>
+<li><a href="https://safe.nrao.edu/wiki/bin/view/Main/WebHome">The NRAO CASA Public Wiki</a> — An older collection of NRAO CASA notes.</li>
+<li><a href="https://casaguides.nrao.edu/index.php?title=Image_Continuum">Create an Averaged Continuum MS</a> — Spectral averaging trades a smaller Measurement Set (MS) for possible bandwidth smearing. Choose channel widths based on the observing setup and acceptable loss.</li>
+<li><a href="https://casaguides.nrao.edu/index.php/ALMA_Cycle_7_Imaging_Pipeline_Reprocessing">Imaging Pipeline Reprocessing</a> — Examples of reprocessing ALMA Cycle 7 interferometric imaging products.</li>
+<li><a href="https://casaguides.nrao.edu/index.php/M100_Band3_Combine_6.1">Combine data</a> — An M100 Band 3 example for combining data with CASA 6.1.</li>
+<li><a href="https://casaguides.nrao.edu/index.php?title=Self-Calibration_Template">Self-calibration</a> — A template for planning and running self-calibration.</li>
+<li><a href="https://github.com/folguinch/GoContinuum">GoContinuum</a> — A CASA-based continuum subtraction tool that uses asymmetric sigma clipping to identify line-free channels.</li>
+</ul>
+<section><h2>Imaging notes</h2><p>As a starting point for deconvolution, aim for roughly 3–5 pixels across the synthesized beam. Set the cell size using the actual beam for the dataset. Choose the image dimensions to cover the field of interest; sizes with small prime factors can improve Fourier-transform efficiency. Check task behavior against the documentation for your CASA version.</p></section>
+</main>
+<footer><div class="wrap">Shanghuo Li · <a href="https://astronomy.nju.edu.cn/people/lsh.html">Nanjing University faculty profile</a> · <a href="../about.html#contact">Contact</a></div></footer>
+</body>
 </html>
